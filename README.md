@@ -1,6 +1,6 @@
 # Hello Header
 
-Hello Paragraph
+Hello Paragraph, This Repo learn how to use git & github
 
 - list one
 - list two
